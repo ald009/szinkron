@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-2D-tomb\KT-amoba\bin\Debug\KT-amoba.exe.config
+H:\Asztali AF 11D\KT-2D-tomb\KT-amoba\bin\Debug\KT-amoba.exe
+H:\Asztali AF 11D\KT-2D-tomb\KT-amoba\bin\Debug\KT-amoba.pdb
+H:\Asztali AF 11D\KT-2D-tomb\KT-amoba\obj\Debug\KT-amoba.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-2D-tomb\KT-amoba\obj\Debug\KT-amoba.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-2D-tomb\KT-amoba\obj\Debug\KT-amoba.exe
+H:\Asztali AF 11D\KT-2D-tomb\KT-amoba\obj\Debug\KT-amoba.pdb
+H:\Asztali AF 11D\KT-2D-tomb\KT-amoba\obj\Debug\KT-amoba.exe.config

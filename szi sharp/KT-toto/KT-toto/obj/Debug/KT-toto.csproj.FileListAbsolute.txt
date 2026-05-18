@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-toto\KT-toto\bin\Debug\KT-toto.exe.config
+H:\Asztali AF 11D\KT-toto\KT-toto\bin\Debug\KT-toto.exe
+H:\Asztali AF 11D\KT-toto\KT-toto\bin\Debug\KT-toto.pdb
+H:\Asztali AF 11D\KT-toto\KT-toto\obj\Debug\KT-toto.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-toto\KT-toto\obj\Debug\KT-toto.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-toto\KT-toto\obj\Debug\KT-toto.exe
+H:\Asztali AF 11D\KT-toto\KT-toto\obj\Debug\KT-toto.pdb
+H:\Asztali AF 11D\KT-toto\KT-toto\obj\Debug\KT-toto.exe.config

@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-OOP\KT-OOP\bin\Debug\KT-OOP.exe.config
+H:\Asztali AF 11D\KT-OOP\KT-OOP\bin\Debug\KT-OOP.exe
+H:\Asztali AF 11D\KT-OOP\KT-OOP\bin\Debug\KT-OOP.pdb
+H:\Asztali AF 11D\KT-OOP\KT-OOP\obj\Debug\KT-OOP.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-OOP\KT-OOP\obj\Debug\KT-OOP.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-OOP\KT-OOP\obj\Debug\KT-OOP.exe
+H:\Asztali AF 11D\KT-OOP\KT-OOP\obj\Debug\KT-OOP.pdb
+H:\Asztali AF 11D\KT-OOP\KT-OOP\obj\Debug\KT-OOP.exe.config

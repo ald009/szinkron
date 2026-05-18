@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-fajlkiiratas\laz\bin\Debug\laz.exe.config
+H:\Asztali AF 11D\KT-fajlkiiratas\laz\bin\Debug\laz.exe
+H:\Asztali AF 11D\KT-fajlkiiratas\laz\bin\Debug\laz.pdb
+H:\Asztali AF 11D\KT-fajlkiiratas\laz\obj\Debug\laz.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-fajlkiiratas\laz\obj\Debug\laz.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-fajlkiiratas\laz\obj\Debug\laz.exe
+H:\Asztali AF 11D\KT-fajlkiiratas\laz\obj\Debug\laz.pdb
+H:\Asztali AF 11D\KT-fajlkiiratas\laz\obj\Debug\laz.exe.config

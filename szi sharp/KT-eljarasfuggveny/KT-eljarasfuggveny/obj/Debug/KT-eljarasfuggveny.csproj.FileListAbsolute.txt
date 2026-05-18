@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-eljarasfuggveny\KT-eljarasfuggveny\bin\Debug\KT-eljarasfuggveny.exe.config
+H:\Asztali AF 11D\KT-eljarasfuggveny\KT-eljarasfuggveny\bin\Debug\KT-eljarasfuggveny.exe
+H:\Asztali AF 11D\KT-eljarasfuggveny\KT-eljarasfuggveny\bin\Debug\KT-eljarasfuggveny.pdb
+H:\Asztali AF 11D\KT-eljarasfuggveny\KT-eljarasfuggveny\obj\Debug\KT-eljarasfuggveny.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-eljarasfuggveny\KT-eljarasfuggveny\obj\Debug\KT-eljarasfuggveny.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-eljarasfuggveny\KT-eljarasfuggveny\obj\Debug\KT-eljarasfuggveny.exe
+H:\Asztali AF 11D\KT-eljarasfuggveny\KT-eljarasfuggveny\obj\Debug\KT-eljarasfuggveny.pdb
+H:\Asztali AF 11D\KT-eljarasfuggveny\KT-eljarasfuggveny\obj\Debug\KT-eljarasfuggveny.exe.config

@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-2D-tomb\KT-panelhaz\bin\Debug\KT-panelhaz.exe.config
+H:\Asztali AF 11D\KT-2D-tomb\KT-panelhaz\bin\Debug\KT-panelhaz.exe
+H:\Asztali AF 11D\KT-2D-tomb\KT-panelhaz\bin\Debug\KT-panelhaz.pdb
+H:\Asztali AF 11D\KT-2D-tomb\KT-panelhaz\obj\Debug\KT-panelhaz.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-2D-tomb\KT-panelhaz\obj\Debug\KT-panelhaz.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-2D-tomb\KT-panelhaz\obj\Debug\KT-panelhaz.exe
+H:\Asztali AF 11D\KT-2D-tomb\KT-panelhaz\obj\Debug\KT-panelhaz.pdb
+H:\Asztali AF 11D\KT-2D-tomb\KT-panelhaz\obj\Debug\KT-panelhaz.exe.config

@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(240, 210, 175);
+    
+}
+
+#szamologep{
+    
+    margin-top: 10%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    border: 2px black solid;
+    border-radius: 15px;
+    
+}
+
+input[type=button]{
+    font-weight: bold;
+    width: 100px;
+    height: 100px;
+    margin: 0px;
+    
+    border: 2px black solid;
+    font-size: 3rem;
+    border-radius: 10px;
+}
+
+input[type=button]:hover{
+    background-color: rgb(224, 127, 127);
+    
+}
+
+#kijelzo{
+    cursor:pointer;
+    font-weight: bold;
+    text-align: right;
+    width: 408px;
+    height: 100px;
+    background-color: rgb(255, 207, 207);
+    font-size: 3rem;
+    border: none;
+    border-bottom: 2px solid black;
+    border-radius: 15px;
+}

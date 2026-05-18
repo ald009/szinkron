@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-Fajlbeolvasas\2-RGB\bin\Debug\2-RGB.exe.config
+H:\Asztali AF 11D\KT-Fajlbeolvasas\2-RGB\bin\Debug\2-RGB.exe
+H:\Asztali AF 11D\KT-Fajlbeolvasas\2-RGB\bin\Debug\2-RGB.pdb
+H:\Asztali AF 11D\KT-Fajlbeolvasas\2-RGB\obj\Debug\2-RGB.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-Fajlbeolvasas\2-RGB\obj\Debug\2-RGB.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-Fajlbeolvasas\2-RGB\obj\Debug\2-RGB.exe
+H:\Asztali AF 11D\KT-Fajlbeolvasas\2-RGB\obj\Debug\2-RGB.pdb
+H:\Asztali AF 11D\KT-Fajlbeolvasas\2-RGB\obj\Debug\2-RGB.exe.config

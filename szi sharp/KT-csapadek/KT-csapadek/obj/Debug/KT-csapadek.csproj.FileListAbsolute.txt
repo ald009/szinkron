@@ -1,0 +1,15 @@
+C:\Users\kovacstibor\source\repos\KT-csapadek\KT-csapadek\bin\Debug\KT-csapadek.exe.config
+C:\Users\kovacstibor\source\repos\KT-csapadek\KT-csapadek\bin\Debug\KT-csapadek.exe
+C:\Users\kovacstibor\source\repos\KT-csapadek\KT-csapadek\bin\Debug\KT-csapadek.pdb
+C:\Users\kovacstibor\source\repos\KT-csapadek\KT-csapadek\obj\Debug\KT-csapadek.csproj.AssemblyReference.cache
+C:\Users\kovacstibor\source\repos\KT-csapadek\KT-csapadek\obj\Debug\KT-csapadek.csproj.CoreCompileInputs.cache
+C:\Users\kovacstibor\source\repos\KT-csapadek\KT-csapadek\obj\Debug\KT-csapadek.exe
+C:\Users\kovacstibor\source\repos\KT-csapadek\KT-csapadek\obj\Debug\KT-csapadek.pdb
+H:\Asztali AF 11D\KT-csapadek\KT-csapadek\bin\Debug\KT-csapadek.exe.config
+H:\Asztali AF 11D\KT-csapadek\KT-csapadek\bin\Debug\KT-csapadek.exe
+H:\Asztali AF 11D\KT-csapadek\KT-csapadek\bin\Debug\KT-csapadek.pdb
+H:\Asztali AF 11D\KT-csapadek\KT-csapadek\obj\Debug\KT-csapadek.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-csapadek\KT-csapadek\obj\Debug\KT-csapadek.exe.config
+H:\Asztali AF 11D\KT-csapadek\KT-csapadek\obj\Debug\KT-csapadek.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-csapadek\KT-csapadek\obj\Debug\KT-csapadek.exe
+H:\Asztali AF 11D\KT-csapadek\KT-csapadek\obj\Debug\KT-csapadek.pdb

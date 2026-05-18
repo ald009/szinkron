@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KT-fajlkiiratas", "KT-fajlkiiratas\KT-fajlkiiratas.csproj", "{AF69400E-F87E-48C6-BE48-BDDEE23F8A69}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "laz", "laz\laz.csproj", "{6A066902-4E87-4D95-9861-7CA7B91E739C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF69400E-F87E-48C6-BE48-BDDEE23F8A69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF69400E-F87E-48C6-BE48-BDDEE23F8A69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF69400E-F87E-48C6-BE48-BDDEE23F8A69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF69400E-F87E-48C6-BE48-BDDEE23F8A69}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6A066902-4E87-4D95-9861-7CA7B91E739C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A066902-4E87-4D95-9861-7CA7B91E739C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A066902-4E87-4D95-9861-7CA7B91E739C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A066902-4E87-4D95-9861-7CA7B91E739C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20CF295A-ED37-4748-8E57-78E1C30EC61A}
+	EndGlobalSection
+EndGlobal

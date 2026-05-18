@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-2D-tomb\KT-2D-tomb\bin\Debug\KT-2D-tomb.exe.config
+H:\Asztali AF 11D\KT-2D-tomb\KT-2D-tomb\bin\Debug\KT-2D-tomb.exe
+H:\Asztali AF 11D\KT-2D-tomb\KT-2D-tomb\bin\Debug\KT-2D-tomb.pdb
+H:\Asztali AF 11D\KT-2D-tomb\KT-2D-tomb\obj\Debug\KT-2D-tomb.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-2D-tomb\KT-2D-tomb\obj\Debug\KT-2D-tomb.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-2D-tomb\KT-2D-tomb\obj\Debug\KT-2D-tomb.exe
+H:\Asztali AF 11D\KT-2D-tomb\KT-2D-tomb\obj\Debug\KT-2D-tomb.pdb
+H:\Asztali AF 11D\KT-2D-tomb\KT-2D-tomb\obj\Debug\KT-2D-tomb.exe.config

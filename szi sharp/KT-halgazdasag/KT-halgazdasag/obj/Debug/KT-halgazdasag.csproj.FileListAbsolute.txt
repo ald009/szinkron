@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-halgazdasag\KT-halgazdasag\bin\Debug\KT-halgazdasag.exe.config
+H:\Asztali AF 11D\KT-halgazdasag\KT-halgazdasag\bin\Debug\KT-halgazdasag.exe
+H:\Asztali AF 11D\KT-halgazdasag\KT-halgazdasag\bin\Debug\KT-halgazdasag.pdb
+H:\Asztali AF 11D\KT-halgazdasag\KT-halgazdasag\obj\Debug\KT-halgazdasag.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-halgazdasag\KT-halgazdasag\obj\Debug\KT-halgazdasag.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-halgazdasag\KT-halgazdasag\obj\Debug\KT-halgazdasag.exe
+H:\Asztali AF 11D\KT-halgazdasag\KT-halgazdasag\obj\Debug\KT-halgazdasag.pdb
+H:\Asztali AF 11D\KT-halgazdasag\KT-halgazdasag\obj\Debug\KT-halgazdasag.exe.config

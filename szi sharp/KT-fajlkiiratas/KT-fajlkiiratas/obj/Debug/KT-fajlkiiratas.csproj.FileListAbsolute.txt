@@ -1,0 +1,8 @@
+H:\Asztali AF 11D\KT-fajlkiiratas\KT-fajlkiiratas\bin\Debug\KT-fajlkiiratas.exe.config
+H:\Asztali AF 11D\KT-fajlkiiratas\KT-fajlkiiratas\bin\Debug\KT-fajlkiiratas.exe
+H:\Asztali AF 11D\KT-fajlkiiratas\KT-fajlkiiratas\bin\Debug\KT-fajlkiiratas.pdb
+H:\Asztali AF 11D\KT-fajlkiiratas\KT-fajlkiiratas\obj\Debug\KT-fajlkiiratas.csproj.AssemblyReference.cache
+H:\Asztali AF 11D\KT-fajlkiiratas\KT-fajlkiiratas\obj\Debug\KT-fajlkiiratas.csproj.CoreCompileInputs.cache
+H:\Asztali AF 11D\KT-fajlkiiratas\KT-fajlkiiratas\obj\Debug\KT-fajlkiiratas.exe
+H:\Asztali AF 11D\KT-fajlkiiratas\KT-fajlkiiratas\obj\Debug\KT-fajlkiiratas.pdb
+H:\Asztali AF 11D\KT-fajlkiiratas\KT-fajlkiiratas\obj\Debug\KT-fajlkiiratas.exe.config
